@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Scalable UI core -->
+    <bool name="config_enableScalableUI" translatable="false">true</bool>
+    <bool name="config_enableClearBackStack" translatable="false">false</bool>
+    <bool name="config_enableSafeAreaAndToolbarPerDisplay">false</bool>
+    <integer name="config_systemBarSuwBehavior">1</integer>
+
+    <!-- System bars -->
+    <bool name="config_enableTopSystemBar">true</bool>
+    <bool name="config_enableBottomSystemBar">true</bool>
+
+    <!-- App grid button -->
+    <string name="system_bar_app_drawer_intent" translatable="false">intent:#Intent;action=com.android.car.carlauncher.ACTION_APP_GRID;package=com.android.car.carlauncher;launchFlags=0x24000000;end</string>
+
+    <!-- Panel layout -->
+    <array name="window_states">
+        <item>@xml/media_panel</item>
+        <item>@xml/phone_panel</item>
+        <item>@xml/map_panel</item>
+        <item>@xml/phone_shadow</item>
+        <item>@xml/settings_panel</item>
+        <item>@xml/settings_shadow</item>
+        <item>@xml/media_source_panel</item>
+        <item>@xml/media_source_shadow</item>
+        <item>@xml/app_grid_blur</item>
+        <item>@xml/agenda_widget</item>
+        <item>@xml/car_status</item>
+        <item>@xml/smart_home</item>
+        <item>@xml/clock</item>
+        <item>@xml/panel_app_grid</item>
+        <item>@xml/app_panel</item>
+
+        <item>@xml/climate_widget</item>
+    </array>
+
+    <!-- Auto-launch activities into panels at startup -->
+    <string-array name="config_default_activities" translatable="false">
+        <item>media_panel;com.android.car.carlauncher/com.android.car.carlauncher.ControlBarActivity</item>
+        <item>phone_panel;com.android.car.dialer/com.android.car.dialer.ui.dashboard.RecentCallsDashboardActivity</item>
+                        <item>map_panel;com.android.car.mapsplaceholder/com.android.car.mapsplaceholder.MapsPlaceholderActivity</item>
+        <item>agenda_widget;com.android.car.mockwidgets/com.android.car.mockwidgets.AgendaActivity</item>
+        <item>car_status;com.android.car.mockwidgets/com.android.car.mockwidgets.DrivingStatsActivity</item>
+        <item>smart_home;com.android.car.mockwidgets/com.android.car.mockwidgets.SmartDeviceActivity</item>
+        <item>clock;com.android.car.mockwidgets/com.android.car.mockwidgets.TimeWidgetActivity</item>
+        <item>climate_widget;com.android.car.mockwidgets/com.android.car.mockwidgets.ClimateActivity</item>
+        <item>settings_shadow;@layout/phone_shadow_view</item>
+    </string-array>
+</resources>
